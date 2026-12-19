@@ -5,17 +5,17 @@
    ========================================================= */
 :root {
     /* Brand */
-    --primary: #1e7bf2;        /* main brand color: highlights, links, buttons, icon tiles */
-    --primary-dark: #1557c0;   /* darker shade of primary: CTA gradient end */
+    --primary: #2563eb;        /* main brand color: highlights, links, buttons, icon tiles */
+    --primary-dark: #1d4ed8;   /* darker shade of primary: CTA gradient end */
     --on-primary: #ffffff;     /* text/icons placed on primary (CTA box) */
-    --secondary: #2fa84f;      /* second brand color: check marks, every 2nd icon tile */
+    --secondary: #3c9a52;      /* second brand color: check marks, every 2nd icon tile */
 
     /* Surfaces & text */
-    --bg: #f7f9fc;             /* page background */
+    --bg: #f8f7f4;             /* page background */
     --surface: #ffffff;        /* cards, screenshots band, legal card */
-    --text: #0f172a;           /* main text */
-    --muted: #64748b;          /* secondary text */
-    --line: #e2e8f0;           /* borders */
+    --text: #1c1917;           /* main text */
+    --muted: #78716c;          /* secondary text */
+    --line: #e8e6e1;           /* borders */
 
     /* Shape & type */
     --radius: 28px;            /* card corner radius */
@@ -25,15 +25,15 @@
 /* Dark mode. If the app has no dark mode, delete this whole @media block. */
 @media (prefers-color-scheme: dark) {
     :root {
-        --primary: #4c9bff;
-        --primary-dark: #1e7bf2;
+        --primary: #3b82f6;
+        --primary-dark: #1d4ed8;
         --on-primary: #ffffff;
-        --secondary: #4cc46d;
-        --bg: #0b1120;
-        --surface: #141c2f;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --line: #1f2a40;
+        --secondary: #4caf62;
+        --bg: #121417;
+        --surface: #1c1f24;
+        --text: #f3f4f6;
+        --muted: #a1a1aa;
+        --line: #2a2f37;
     }
 }
 /* ======================= END THEME ======================= */

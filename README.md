@@ -1,33 +1,32 @@
-# app-landing-page-template
+# Gambit — Daily Chess Puzzles
 
-A clean, responsive landing page template for iOS apps, ready for GitHub Pages.
-Plain HTML + one CSS file, light and dark mode, no build step, no emoji.
+![Gambit](assets/icon.png)
 
-## What's inside
+> **Sharpen your chess tactics, one step at a time.**
 
-| File | Purpose |
-|---|---|
-| `index.html` | Landing page: nav, hero, features, optional stats, screenshots, call to action, footer |
-| `privacy-policy.html` | Standard privacy policy with optional blocks (ads, analytics, purchases, location, ...) |
-| `terms-and-conditions.html` | Standard terms with optional blocks |
-| `support.html` | Support page: contact, app-specific questions and common answers, with the same optional blocks |
-| `styles.css` | All styles. Colors live in the `THEME` block at the top |
-| `app-ads.txt` | AdMob seller file |
-| `assets/` | `icon.png` and `screen-N.png` placeholders, `icons.svg` feature icon set, `fonts/` Montserrat 400/600/700 |
-| `TEMPLATE.md` | Step-by-step fill-in instructions, written so an AI assistant can follow them |
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6849481155)
 
-## Create a site for a new app
+## Key Features
 
-1. Create a new repo from this template (or copy the files).
-2. Ask your AI assistant:
+- **A lesson path**: 75 levels across 15 themes, from mate in one to endgames, with up to three stars each.
+- **Daily puzzle**: the same puzzle for everyone, every day, with a calendar of solved days.
+- **Adaptive practice**: endless puzzles picked near your rating.
+- **Learn from misses**: hints, short explanations and a review of missed puzzles.
+- **Streaks and ranks**: XP, a daily goal, streak freezes and ranks from Pawn to Grandmaster.
+- **Make it yours**: board themes, piece sets, light and dark mode, sounds and haptics.
 
-   > Follow `TEMPLATE.md` to turn this template into the landing site for `<App Store link>`. Repo name: `<repo>`. Language: `en`.
+## Screenshots
 
-   Or do it yourself: replace every `[PLACEHOLDER]` as described in `TEMPLATE.md`.
-3. Put the app icon and screenshots in `assets/`.
-4. Run the checks at the end of `TEMPLATE.md`.
-5. Enable GitHub Pages (Settings → Pages → deploy from `main`, root).
+<p align="center">
+  <img src="assets/screen-1.png" alt="Gambit Screen 1" width="23%">
+  <img src="assets/screen-2.png" alt="Gambit Screen 2" width="23%">
+  <img src="assets/screen-3.png" alt="Gambit Screen 3" width="23%">
+</p>
 
-## License
+## Legal & Support
 
-MIT, see [LICENSE](LICENSE).
+- [Landing Page](index.html)
+- [Privacy Policy](privacy-policy.html)
+- [Terms & Conditions](terms-and-conditions.html)
+- [Support](support.html)
+- **Contact**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
